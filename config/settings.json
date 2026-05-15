@@ -1,0 +1,21 @@
+{
+  "kafka": {
+    "bootstrap_servers": "localhost:9092",
+    "raw_topic": "cyber.raw.events",
+    "consumer_group": "cybergraph-analyzer"
+  },
+  "elasticsearch": {
+    "url": "http://localhost:9200",
+    "indices": {
+      "events": "cybergraph-events",
+      "alerts": "cybergraph-alerts",
+      "anomalies": "cybergraph-anomalies",
+      "nodes": "cybergraph-nodes",
+      "edges": "cybergraph-edges"
+    }
+  },
+  "consumer": {
+    "max_messages": 500,
+    "idle_timeout_seconds": 8
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "employees": [
+    {
+      "employee_id": "EMP-001",
+      "user": "oleksandr.koval",
+      "full_name": "Олександр Коваль",
+      "department": "Керівництво",
+      "role": "Директор",
+      "expected_ips": [
+        "10.10.1.11"
+      ],
+      "usual_hosts": [
+        "WS-DIR-01"
+      ],
+      "usual_files": [
+        "/docs/management/strategy_2026.xlsx",
+        "/docs/reports/monthly_summary.xlsx"
+      ]
+    },
+    {
+      "employee_id": "EMP-002",
+      "user": "olena.melnyk",
+      "full_name": "Олена Мельник",
+      "department": "Фінансовий відділ",
+      "role": "Головний бухгалтер",
+      "expected_ips": [
+        "10.10.1.21"
+      ],
+      "usual_hosts": [
+        "WS-FIN-01"
+      ],
+      "usual_files": [
+        "/finance/budget_2026.xlsx",
+        "/finance/invoices/may_register.xlsx"
+      ]
+    },
+    {
+      "employee_id": "EMP-003",
+      "user": "andrii.shevchenko",
+      "full_name": "Андрій Шевченко",
+      "department": "Фінансовий відділ",
+      "role": "Економіст",
+      "expected_ips": [
+        "10.10.1.22"
+      ],
+      "usual_hosts": [
+        "WS-FIN-02"
+      ],
+      "usual_files": [
+        "/finance/invoices/may_register.xlsx",
+        "/finance/payments/payment_plan.xlsx"
+      ]
+    },
+    {
+      "employee_id": "EMP-004",
+      "user": "maria.bondarenko",
+      "full_name": "Марія Бондаренко",
+      "department": "Відділ кадрів",
+      "role": "HR-спеціаліст",
+      "expected_ips": [
+        "10.10.1.31"
+      ],
+      "usual_hosts": [
+        "WS-HR-01"
+      ],
+      "usual_files": [
+        "/hr/staff_list.xlsx",
+        "/hr/vacations_2026.xlsx"
+      ]
+    },
+    {
+      "employee_id": "EMP-005",
+      "user": "oleh.oleksandrovych",
+      "full_name": "Олег Олександрович",
+      "department": "Відділ митного оформлення",
+      "role": "Інспектор",
+      "expected_ips": [
+        "10.10.1.41"
+      ],
+      "usual_hosts": [
+        "WS-CUSTOMS-01"
+      ],
+      "usual_files": [
+        "/customs/declarations/may_declarations.xlsx",
+        "/customs/risk_profiles/public_extract.xlsx"
+      ]
+    },
+    {
+      "employee_id": "EMP-006",
+      "user": "iryna.tkachenko",
+      "full_name": "Ірина Ткаченко",
+      "department": "Відділ митного оформлення",
+      "role": "Старший інспектор",
+      "expected_ips": [
+        "10.10.1.42"
+      ],
+      "usual_hosts": [
+        "WS-CUSTOMS-02"
+      ],
+      "usual_files": [
+        "/customs/declarations/may_declarations.xlsx",
+        "/customs/cases/case_2026_05_01.pdf"
+      ]
+    },
+    {
+      "employee_id": "EMP-007",
+      "user": "bohdan.petrenko",
+      "full_name": "Богдан Петренко",
+      "department": "Юридичний відділ",
+      "role": "Юрист",
+      "expected_ips": [
+        "10.10.1.51"
+      ],
+      "usual_hosts": [
+        "WS-LAW-01"
+      ],
+      "usual_files": [
+        "/legal/contracts/contract_register.xlsx",
+        "/legal/claims/claim_2026_05.pdf"
+      ]
+    },
+    {
+      "employee_id": "EMP-008",
+      "user": "anna.hrytsenko",
+      "full_name": "Анна Гриценко",
+      "department": "Канцелярія",
+      "role": "Документознавець",
+      "expected_ips": [
+        "10.10.1.61"
+      ],
+      "usual_hosts": [
+        "WS-DOC-01"
+      ],
+      "usual_files": [
+        "/docs/incoming/incoming_register.xlsx",
+        "/docs/outgoing/outgoing_register.xlsx"
+      ]
+    },
+    {
+      "employee_id": "EMP-009",
+      "user": "dmytro.romaniuk",
+      "full_name": "Дмитро Романюк",
+      "department": "ІТ-відділ",
+      "role": "Системний адміністратор",
+      "expected_ips": [
+        "10.10.1.71"
+      ],
+      "usual_hosts": [
+        "WS-IT-01",
+        "SRV-LOG-01"
+      ],
+      "usual_files": [
+        "/it/logs/system_health.log",
+        "/it/inventory/hosts.xlsx"
+      ]
+    },
+    {
+      "employee_id": "EMP-010",
+      "user": "nataliia.moroz",
+      "full_name": "Наталія Мороз",
+      "department": "Архів",
+      "role": "Архіваріус",
+      "expected_ips": [
+        "10.10.1.81"
+      ],
+      "usual_hosts": [
+        "WS-ARCH-01"
+      ],
+      "usual_files": [
+        "/archive/cases/archive_register.xlsx",
+        "/archive/public_requests.xlsx"
+      ]
+    },
+    {
+      "employee_id": "EMP-011",
+      "user": "serhii.lysenko",
+      "full_name": "Сергій Лисенко",
+      "department": "Відділ ризиків",
+      "role": "Аналітик ризиків",
+      "expected_ips": [
+        "10.10.1.91"
+      ],
+      "usual_hosts": [
+        "WS-RISK-01"
+      ],
+      "usual_files": [
+        "/risk/profiles/risk_profiles_public.xlsx",
+        "/risk/reports/risk_report_may.xlsx"
+      ]
+    },
+    {
+      "employee_id": "EMP-012",
+      "user": "tetiana.ivanenko",
+      "full_name": "Тетяна Іваненко",
+      "department": "Відділ закупівель",
+      "role": "Спеціаліст із закупівель",
+      "expected_ips": [
+        "10.10.1.101"
+      ],
+      "usual_hosts": [
+        "WS-PROC-01"
+      ],
+      "usual_files": [
+        "/procurement/tenders/tender_plan.xlsx",
+        "/procurement/contracts/vendor_register.xlsx"
+      ]
+    },
+    {
+      "employee_id": "EMP-013",
+      "user": "viktor.kravets",
+      "full_name": "Віктор Кравець",
+      "department": "Склад",
+      "role": "Комірник",
+      "expected_ips": [
+        "10.10.1.111"
+      ],
+      "usual_hosts": [
+        "WS-WH-01"
+      ],
+      "usual_files": [
+        "/warehouse/inventory/stock_may.xlsx",
+        "/warehouse/acts/transfer_acts.xlsx"
+      ]
+    },
+    {
+      "employee_id": "EMP-014",
+      "user": "yuliia.savchuk",
+      "full_name": "Юлія Савчук",
+      "department": "Приймальня громадян",
+      "role": "Оператор звернень",
+      "expected_ips": [
+        "10.10.1.121"
+      ],
+      "usual_hosts": [
+        "WS-CALL-01"
+      ],
+      "usual_files": [
+        "/citizens/requests/request_register.xlsx",
+        "/citizens/templates/public_template.docx"
+      ]
+    },
+    {
+      "employee_id": "EMP-015",
+      "user": "roman.danyliuk",
+      "full_name": "Роман Данилюк",
+      "department": "Охорона",
+      "role": "Черговий",
+      "expected_ips": [
+        "10.10.1.131"
+      ],
+      "usual_hosts": [
+        "WS-SEC-01"
+      ],
+      "usual_files": [
+        "/security/visitors/visitor_log.xlsx",
+        "/security/shifts/may_shifts.xlsx"
+      ]
+    }
+  ],
+  "critical_files": [
+    "/finance/budget_2026.xlsx",
+    "/finance/payments/payment_plan.xlsx",
+    "/finance/payroll/salary_register.xlsx",
+    "/customs/declarations/closed_declarations.xlsx",
+    "/customs/risk_profiles/internal_risk_profiles.xlsx",
+    "/customs/cases/active_investigation_case.pdf",
+    "/hr/personal_data/employees_personal_data.xlsx",
+    "/hr/contracts/employment_contracts.zip",
+    "/legal/contracts/confidential_contracts.xlsx",
+    "/risk/profiles/high_risk_entities.xlsx",
+    "/it/credentials/service_accounts.xlsx",
+    "/it/backup/backup_index.xlsx",
+    "/management/strategy/critical_strategy_2026.docx",
+    "/archive/restricted/confidential_archive_index.xlsx"
+  ]
+}

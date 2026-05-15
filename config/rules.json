@@ -1,0 +1,62 @@
+{
+  "brute_force": {
+    "enabled": true,
+    "window_minutes": 10,
+    "min_failed_logins": 5,
+    "severity": "high"
+  },
+  "successful_login_after_failures": {
+    "enabled": true,
+    "window_minutes": 15,
+    "min_failed_logins": 4,
+    "severity": "critical"
+  },
+  "lateral_movement": {
+    "enabled": true,
+    "window_minutes": 20,
+    "min_unique_hosts": 3,
+    "severity": "high"
+  },
+  "critical_asset_access": {
+    "enabled": true,
+    "critical_assets": [
+      "/finance/budget_2026.xlsx",
+      "/finance/payments/payment_plan.xlsx",
+      "/finance/payroll/salary_register.xlsx",
+      "/customs/declarations/closed_declarations.xlsx",
+      "/customs/risk_profiles/internal_risk_profiles.xlsx",
+      "/customs/cases/active_investigation_case.pdf",
+      "/hr/personal_data/employees_personal_data.xlsx",
+      "/hr/contracts/employment_contracts.zip",
+      "/legal/contracts/confidential_contracts.xlsx",
+      "/risk/profiles/high_risk_entities.xlsx",
+      "/it/credentials/service_accounts.xlsx",
+      "/it/backup/backup_index.xlsx",
+      "/management/strategy/critical_strategy_2026.docx",
+      "/archive/restricted/confidential_archive_index.xlsx"
+    ],
+    "severity": "high"
+  },
+  "suspicious_process": {
+    "enabled": true,
+    "processes": [
+      "powershell.exe",
+      "cmd.exe",
+      "wscript.exe",
+      "rundll32.exe",
+      "regsvr32.exe",
+      "certutil.exe"
+    ],
+    "severity": "medium"
+  },
+  "unusual_ip_login": {
+    "enabled": true,
+    "severity": "critical"
+  },
+  "after_hours_access": {
+    "enabled": true,
+    "start_hour": 19,
+    "end_hour": 7,
+    "severity": "high"
+  }
+}
